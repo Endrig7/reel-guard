@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="Angled">
+        <attr name="rgFill" format="color" />
+        <attr name="rgStroke" format="color" />
+        <attr name="rgStrokeWidth" format="dimension" />
+        <attr name="rgCut" format="dimension" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/scrim"
+    android:clickable="true"
+    android:focusable="false">
+
+    <com.reelguard.app.AngledLinearLayout
+        android:id="@+id/quoteCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginLeft="22dp"
+        android:layout_marginRight="22dp"
+        android:orientation="vertical"
+        android:padding="26dp"
+        app:rgCut="30dp"
+        app:rgFill="@color/surface"
+        app:rgStroke="@color/accent1"
+        app:rgStrokeWidth="1.5dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginRight="10dp"
+                android:src="@drawable/ic_logo" />
+
+            <TextView
+                style="@style/RG.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TIME CHECK" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/quoteText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="@color/text"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/quoteAuthor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:letterSpacing="0.08"
+            android:textColor="@color/silver"
+            android:textSize="13sp" />
+
+        <com.reelguard.app.AngledLinearLayout
+            android:id="@+id/truthBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            app:rgCut="14dp"
+            app:rgFill="#1A0A0D"
+            app:rgStroke="@color/bad">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.22"
+                android:text="THE TRUTH"
+                android:textColor="@color/bad"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/truthText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="3dp"
+                android:textColor="@color/text"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </com.reelguard.app.AngledLinearLayout>
+
+        <TextView
+            android:id="@+id/quoteCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:textColor="@color/silver"
+            android:textSize="13sp" />
+
+        <com.reelguard.app.AngledTextView
+            android:id="@+id/tapHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:letterSpacing="0.2"
+            android:paddingTop="13dp"
+            android:paddingBottom="13dp"
+            android:text="READ IT"
+            android:textColor="@color/text_dim"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:rgCut="10dp"
+            app:rgStroke="@color/stroke" />
+    </com.reelguard.app.AngledLinearLayout>
+</FrameLayout>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+<defs>
+<linearGradient id="silver" gradientUnits="userSpaceOnUse" x1="22" y1="18" x2="86" y2="92"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.3" stop-color="#9FAAA5"/><stop offset="0.52" stop-color="#F1F5F3"/><stop offset="0.78" stop-color="#6C7873"/><stop offset="1" stop-color="#D9E0DD"/></linearGradient>
+<radialGradient id="dial" gradientUnits="userSpaceOnUse" cx="54" cy="54" r="30"><stop offset="0" stop-color="#12261D"/><stop offset="1" stop-color="#020403"/></radialGradient>
+</defs>
+<rect width="108" height="108" rx="22" fill="#050806"/>
+<path d="M18.4,54a35.6,35.6 0 1,0 71.2,0a35.6,35.6 0 1,0 -71.2,0z" fill="none" stroke="#1FD67F" stroke-width="0.6" stroke-linecap="butt" stroke-linejoin="round" opacity="0.55"/>
+<path d="M22,54a32,32 0 1,0 64,0a32,32 0 1,0 -64,0z" fill="none" stroke="url(#silver)" stroke-width="3.4" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M24.6,54a29.4,29.4 0 1,0 58.8,0a29.4,29.4 0 1,0 -58.8,0z" fill="url(#dial)" stroke="#2B4A3A" stroke-width="0.5" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M87.2,50.6h3.6v6.8h-3.6z" fill="url(#silver)"/>
+<path d="M54,32.5L54,26.8" fill="none" stroke="url(#silver)" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M66.1,33.04L67.6,30.44" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M74.96,41.9L77.56,40.4" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M75.5,54L81.2,54" fill="none" stroke="url(#silver)" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M74.96,66.1L77.56,67.6" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M66.1,74.96L67.6,77.56" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M54,75.5L54,81.2" fill="none" stroke="url(#silver)" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M41.9,74.96L40.4,77.56" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M33.04,66.1L30.44,67.6" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M32.5,54L26.8,54" fill="none" stroke="url(#silver)" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M33.04,41.9L30.44,40.4" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M41.9,33.04L40.4,30.44" fill="none" stroke="url(#silver)" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M54,54L42.31,47.25" fill="none" stroke="url(#silver)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54,54L72.19,43.5" fill="none" stroke="url(#silver)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54,54L46.48,74.67" fill="none" stroke="#1FD67F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M51.8,54a2.2,2.2 0 1,0 4.4,0a2.2,2.2 0 1,0 -4.4,0z" fill="#1FD67F"/>
+<path d="M28.27,26.91L40.34,44.28L50.6,64.87L62.07,90.48L47.25,66.65L35.92,46.62z" fill="url(#silver)" stroke="#050806" stroke-width="0.9" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M55.64,79.89Q55.94,84.29 54.74,87.89A1.7,1.7 0 1,0 58.14,87.89Q56.94,84.29 57.24,79.89z" fill="url(#silver)" stroke="#050806" stroke-width="0.5" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M37.1,22.21L49.17,39.58L59.43,60.17L70.9,85.79L56.08,61.96L44.75,41.93z" fill="url(#silver)" stroke="#050806" stroke-width="0.9" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M65.41,76.96Q65.71,83.28 64.51,88.46A1.7,1.7 0 1,0 67.91,88.46Q66.71,83.28 67.01,76.96z" fill="url(#silver)" stroke="#050806" stroke-width="0.5" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M45.93,17.52L57.99,34.89L68.26,55.48L79.73,81.09L64.91,57.26L53.58,37.23z" fill="url(#silver)" stroke="#050806" stroke-width="0.9" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M72.83,69.61Q73.13,72.91 71.93,75.61A1.7,1.7 0 1,0 75.33,75.61Q74.13,72.91 74.43,69.61z" fill="url(#silver)" stroke="#050806" stroke-width="0.5" stroke-linecap="butt" stroke-linejoin="round"/>
+</svg>

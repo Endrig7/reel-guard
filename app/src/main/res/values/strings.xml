@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReelGuard</string>
+    <string name="accessibility_service_description">Watches Instagram and YouTube to block the Home feed, Reels and Shorts. It shows a time-check popup and sends you to your chats instead. Chats, search, Explore and profiles keep working. Nothing is recorded or sent anywhere.</string>
+</resources>

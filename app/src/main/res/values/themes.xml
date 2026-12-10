@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ReelGuard" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/accent1</item>
+        <item name="colorPrimaryVariant">@color/accent2</item>
+        <item name="colorSecondary">@color/accent1</item>
+        <item name="colorOnPrimary">@color/bg0</item>
+        <item name="colorOnSecondary">@color/bg0</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="android:statusBarColor">@color/bg1</item>
+        <item name="android:navigationBarColor">@color/bg0</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text_dim</item>
+        <item name="android:textColorHint">#55FFFFFF</item>
+        <item name="android:fontFamily">@font/chakra_petch</item>
+        <item name="fontFamily">@font/chakra_petch</item>
+        <item name="alertDialogTheme">@style/Theme.ReelGuard.Dialog</item>
+    </style>
+
+    <style name="Theme.ReelGuard.Dialog" parent="Theme.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">@color/accent1</item>
+        <item name="colorSurface">@color/surface2</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="android:fontFamily">@font/chakra_petch</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.MaterialComponents.Button.TextButton.Dialog</item>
+    </style>
+
+    <style name="Theme.ReelGuard.Preview" parent="Theme.ReelGuard">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="RG.Label" parent="">
+        <item name="android:textColor">@color/accent1</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.2</item>
+    </style>
+
+    <style name="RG.Title" parent="">
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+
+    <style name="RG.Body" parent="">
+        <item name="android:textColor">@color/text_dim</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <style name="RG.Card" parent="">
+        <item name="rgFill">@color/surface</item>
+        <item name="rgStroke">@color/stroke</item>
+        <item name="rgStrokeWidth">1dp</item>
+        <item name="rgCut">18dp</item>
+        <item name="android:padding">20dp</item>
+        <item name="android:layout_marginBottom">14dp</item>
+    </style>
+
+    <style name="RG.Button.Primary" parent="">
+        <item name="rgFill">@color/accent1</item>
+        <item name="rgStroke">@color/accent1</item>
+        <item name="rgStrokeWidth">1dp</item>
+        <item name="rgCut">12dp</item>
+        <item name="android:textColor">@color/bg0</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.14</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="RG.Button.Secondary" parent="">
+        <item name="rgFill">#00000000</item>
+        <item name="rgStroke">@color/accent1</item>
+        <item name="rgStrokeWidth">1dp</item>
+        <item name="rgCut">12dp</item>
+        <item name="android:textColor">@color/accent1</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0.14</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+</resources>

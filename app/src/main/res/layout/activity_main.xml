@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="18dp"
+        android:paddingTop="26dp"
+        android:paddingRight="18dp"
+        android:paddingBottom="40dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_marginRight="12dp"
+                android:contentDescription="ReelGuard"
+                android:src="@drawable/ic_logo" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.14"
+                    android:text="REELGUARD"
+                    android:textColor="@color/text"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    style="@style/RG.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="TAKE YOUR TIME BACK" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <com.reelguard.app.AngledTextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:gravity="center"
+            android:letterSpacing="0.18"
+            android:paddingTop="11dp"
+            android:paddingBottom="11dp"
+            android:text="CHECKING"
+            android:textColor="@color/text"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:rgCut="10dp" />
+
+        <!-- Hero stats -->
+        <com.reelguard.app.AngledLinearLayout
+            android:id="@+id/cardHero"
+            style="@style/RG.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            app:rgCut="26dp"
+            app:rgFill="#0B2016"
+            app:rgStroke="@color/accent1">
+
+            <TextView
+                style="@style/RG.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SCROLLS STOPPED TODAY" />
+
+            <TextView
+                android:id="@+id/blockedToday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/text"
+                android:textSize="64sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/blockedTotal"
+                style="@style/RG.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 all time" />
+
+            <com.reelguard.app.AngledButton
+                android:id="@+id/btnPreview"
+                style="@style/RG.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:paddingLeft="22dp"
+                android:paddingRight="22dp"
+                android:text="Preview popup" />
+        </com.reelguard.app.AngledLinearLayout>
+
+        <!-- Progress chart -->
+        <com.reelguard.app.AngledLinearLayout
+            android:id="@+id/cardChart"
+            style="@style/RG.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/RG.Title"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="PROGRESS" />
+
+                <com.reelguard.app.AngledTextView
+                    android:id="@+id/chartRange"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="14dp"
+                    android:paddingTop="6dp"
+                    android:paddingRight="14dp"
+                    android:paddingBottom="6dp"
+                    android:text="14 DAYS"
+                    android:textColor="@color/accent1"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    app:rgCut="7dp"
+                    app:rgStroke="@color/accent1" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/trendText"
+                style="@style/RG.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" />
+
+            <com.reelguard.app.BlockChartView
+                android:id="@+id/blockChart"
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                style="@style/RG.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Bars: blocked attempts per day. White line: 7-day average. Fewer blocks over time means you reach for it less." />
+        </com.reelguard.app.AngledLinearLayout>
+
+        <!-- Protection -->
+        <com.reelguard.app.AngledLinearLayout
+            android:id="@+id/cardProtection"
+            style="@style/RG.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/RG.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:text="PROTECTION" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchMaster"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="Master switch"
+                android:textColor="@color/text"
+                android:textSize="16sp" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchInstagram"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="44dp"
+                android:text="Instagram"
+                android:textColor="@color/text" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchYoutube"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="44dp"
+                android:text="YouTube Shorts"
+                android:textColor="@color/text" />
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchExplore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="44dp"
+                android:text="Allow reels from Explore"
+                android:textColor="@color/text" />
+
+            <TextView
+                style="@style/RG.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Instagram: chats, search, Explore and profiles stay open. The Home feed and the Reels tab are blocked and send you to your chats. A reel opened from a chat plays, but swiping to the next one is blocked. YouTube: every Shorts screen is blocked." />
+
+            <com.reelguard.app.AngledButton
+                android:id="@+id/btnOpenAccessibilitySettings"
+                style="@style/RG.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Open accessibility settings" />
+
+            <com.reelguard.app.AngledButton
+                android:id="@+id/btnBattery"
+                style="@style/RG.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Keep it alive (battery)" />
+        </com.reelguard.app.AngledLinearLayout>
+
+        <!-- Updates -->
+        <com.reelguard.app.AngledLinearLayout
+            android:id="@+id/cardUpdates"
+            style="@style/RG.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/RG.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UPDATES" />
+
+            <TextView
+                android:id="@+id/versionText"
+                style="@style/RG.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+
+            <com.reelguard.app.AngledButton
+                android:id="@+id/btnCheckUpdate"
+                style="@style/RG.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Check for updates" />
+
+            <TextView
+                android:id="@+id/updateStatus"
+                style="@style/RG.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" />
+        </com.reelguard.app.AngledLinearLayout>
+
+        <!-- Advanced -->
+        <com.reelguard.app.AngledLinearLayout
+            android:id="@+id/cardAdvanced"
+            style="@style/RG.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/btnAdvanced"
+                style="@style/RG.Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ADVANCED  ▾" />
+
+            <LinearLayout
+                android:id="@+id/advancedBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/RG.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Tab labels (only change if detection misfires or your phone isn't in English)" />
+
+                <com.reelguard.app.AngledEditText
+                    android:id="@+id/editInstagramLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="Instagram Reels tab label"
+                    android:importantForAutofill="no"
+                    android:padding="12dp"
+                    android:text="Reels"
+                    android:textColor="@color/text"
+                    android:textSize="14sp"
+                    app:rgCut="9dp"
+                    app:rgStroke="@color/stroke" />
+
+                <com.reelguard.app.AngledEditText
+                    android:id="@+id/editYoutubeLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="YouTube Shorts tab label"
+                    android:importantForAutofill="no"
+                    android:padding="12dp"
+                    android:text="Shorts"
+                    android:textColor="@color/text"
+                    android:textSize="14sp"
+                    app:rgCut="9dp"
+                    app:rgStroke="@color/stroke" />
+
+                <TextView
+                    style="@style/RG.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Calibration: turn this on, open the app on the screen that is misbehaving, come back and share the dump in a GitHub issue." />
+
+                <com.google.android.material.switchmaterial.SwitchMaterial
+                    android:id="@+id/switchDumpMode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="Dump screen on next change"
+                    android:textColor="@color/text" />
+
+                <com.reelguard.app.AngledButton
+                    android:id="@+id/btnViewDump"
+                    style="@style/RG.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="View / share last dump" />
+
+                <TextView
+                    android:id="@+id/dumpPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/text_dim"
+                    android:textSize="10sp" />
+
+                <TextView
+                    style="@style/RG.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Never turns itself off: connect the phone by USB once and run this on a PC, then ReelGuard can re-enable itself:" />
+
+                <com.reelguard.app.AngledTextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:fontFamily="monospace"
+                    android:padding="10dp"
+                    android:text="adb shell pm grant com.reelguard.app android.permission.WRITE_SECURE_SETTINGS"
+                    android:textColor="@color/text"
+                    android:textIsSelectable="true"
+                    android:textSize="11sp"
+                    app:rgCut="8dp"
+                    app:rgStroke="@color/stroke" />
+            </LinearLayout>
+        </com.reelguard.app.AngledLinearLayout>
+
+        <TextView
+            style="@style/RG.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Open source (MIT). No accounts, no tracking, nothing leaves your phone.\ngithub.com/Endrig7/reel-guard"
+            android:textSize="11sp" />
+    </LinearLayout>
+</ScrollView>
