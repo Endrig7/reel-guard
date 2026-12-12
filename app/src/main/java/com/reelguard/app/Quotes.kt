@@ -198,29 +198,53 @@ object Quotes {
         "Look at the clock. Remember it. That's how much of today is gone for good."
     )
 
-    private val reminders = listOf(
-        "Reminder: put the phone down and stand up for a minute.",
-        "Reminder: drink a glass of water.",
-        "Reminder: do one thing for ten minutes. Just ten.",
-        "Reminder: open the task you've been avoiding.",
-        "Reminder: message someone you actually care about.",
-        "Reminder: take five deep breaths. The urge will pass.",
-        "Reminder: go outside for five minutes.",
-        "Reminder: write down your next single step.",
-        "Reminder: read two pages of something real.",
-        "Reminder: your chats are still open. Use them for people.",
-        "Reminder: write the one thing that has to be done today.",
-        "Reminder: stretch. Your neck has been bent for too long.",
-        "Reminder: set a 25-minute timer and work until it rings.",
-        "Reminder: tidy one small thing near you.",
-        "Reminder: look at something 20 feet away for 20 seconds."
+    private val purposes = listOf(
+        "You didn't come here to chat. You came to build something. The inbox can wait; your purpose can't.",
+        "Talking to people about nothing is how average people spend their best hours. You are not here to be liked. You are here to win.",
+        "Keep this up and you end up average: the same job, the same excuses, the same stories about what you almost did.",
+        "You are not built for a normal, comfortable, forgettable life. Act like it.",
+        "Ego check: you think you're better than the crowd. Then stop living like the crowd.",
+        "Every reply, every reel, every 'hey' is a vote for mediocrity. Cast fewer.",
+        "You said you'd be someone. Someone doesn't spend the evening in a feed.",
+        "Average people talk about ambition. You were supposed to be the one doing it.",
+        "Conversations don't build empires. Work does. Go build.",
+        "Nobody ever became exceptional by being available to everyone.",
+        "You're not here to socialize. You're here to become dangerous at something.",
+        "If you stay like this, you will be exactly as good as everyone you're scrolling past.",
+        "The people who matter will still be there when you're great. The ones who won't, weren't going to help.",
+        "Your purpose is not in this app. You know where it is. Go there.",
+        "You were meant to stand out. Standing out takes hours that these apps are quietly taking from you.",
+        "Be so busy becoming great that you have no time for this.",
+        "You can be liked, or you can be great. The inbox only pays in the first.",
+        "The version of you that made big plans is watching you do this. He's not impressed.",
+        "Average is comfortable, social and always online. Is that your plan?",
+        "You're smarter than this habit. Prove it with the next hour.",
+        "No empire was ever built in the DMs.",
+        "You don't need more conversations. You need more output.",
+        "Silence, focus and work. That's the whole formula the average never tries.",
+        "You're not behind because of luck. You're behind because you're present everywhere except in your own life.",
+        "Stay in the comfortable lane and you will arrive exactly where everyone else does: nowhere special.",
+        "You are the main character only if you act like it. Main characters don't wait for replies.",
+        "If it's not building you, it's borrowing from you. Pay back the hour.",
+        "Greatness is lonely, deliberate and unpopular. Good. Get started.",
+        "Your circle is not your purpose. Stop letting chatter outrank your mission.",
+        "One more hour like this and you've still decided to be ordinary. Decide again.",
+        "You want to be extraordinary on a schedule built from distractions. Doesn't compute.",
+        "The goal is not to be reachable. The goal is to be undeniable.",
+        "Someone less talented than you will win simply because they stayed focused.",
+        "You're capable of more than this and you know it. That's what makes it embarrassing.",
+        "Talk less. Build more. Let the results do the talking.",
+        "The easy path ends in an average life and a long list of 'someday'.",
+        "Decide who you are, then stop negotiating with the version that wants to scroll.",
+        "You don't owe anyone a reply. You owe yourself a life you're proud of.",
+        "Your future self already exists. He's either grateful or disappointed. You decide which, right now.",
+        "Don't be a spectator in a life you're supposed to be dominating."
     )
 
     fun random(): Quote = all.random()
 
-    /** One blunt truth, optionally followed by a short action reminder. */
-    fun truth(): String {
-        val t = truths.random()
-        return if ((0..2).random() == 0) t + "\n" + reminders.random() else t
-    }
+    fun truth(): String = truths.random()
+
+    /** A purpose-and-ego reminder: brutal about ending up average. */
+    fun purpose(): String = purposes.random()
 }

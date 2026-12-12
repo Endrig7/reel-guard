@@ -11,8 +11,8 @@ android {
         applicationId = "com.reelguard.app"
         minSdk = 26
         targetSdk = 34
-        versionCode = 10
-        versionName = "1.0.0"
+        versionCode = 11
+        versionName = "1.1.0"
     }
 
     // Maintainers: a fixed key in signing/ (git-ignored) lets every build update the previous install.

@@ -41,10 +41,10 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:letterSpacing="0.14"
+                    android:letterSpacing="0.1"
                     android:text="REELGUARD"
                     android:textColor="@color/text"
-                    android:textSize="24sp"
+                    android:textSize="26sp"
                     android:textStyle="bold" />
 
                 <TextView
@@ -58,18 +58,20 @@
 
         <com.reelguard.app.AngledTextView
             android:id="@+id/statusText"
-            android:layout_width="match_parent"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="14dp"
+            android:layout_marginBottom="18dp"
             android:gravity="center"
             android:letterSpacing="0.18"
-            android:paddingTop="11dp"
-            android:paddingBottom="11dp"
+            android:paddingLeft="16dp"
+            android:paddingTop="8dp"
+            android:paddingRight="16dp"
+            android:paddingBottom="8dp"
             android:text="CHECKING"
             android:textColor="@color/text"
-            android:textSize="12sp"
+            android:textSize="10sp"
             android:textStyle="bold"
-            app:rgCut="10dp" />
+            app:rgRound="true" />
 
         <!-- Hero stats -->
         <com.reelguard.app.AngledLinearLayout
@@ -79,9 +81,9 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:padding="22dp"
-            app:rgCut="26dp"
-            app:rgFill="#0B2016"
-            app:rgStroke="@color/accent1">
+            app:rgCut="0dp"
+            app:rgFill="#00000000"
+            app:rgStroke="@color/stroke">
 
             <TextView
                 style="@style/RG.Label"
@@ -95,8 +97,7 @@
                 android:layout_height="wrap_content"
                 android:text="0"
                 android:textColor="@color/text"
-                android:textSize="64sp"
-                android:textStyle="bold" />
+                android:textSize="96sp" />
 
             <TextView
                 android:id="@+id/blockedTotal"
@@ -146,11 +147,11 @@
                     android:paddingRight="14dp"
                     android:paddingBottom="6dp"
                     android:text="14 DAYS"
-                    android:textColor="@color/accent1"
-                    android:textSize="11sp"
+                    android:textColor="@color/text"
+                    android:textSize="10sp"
                     android:textStyle="bold"
-                    app:rgCut="7dp"
-                    app:rgStroke="@color/accent1" />
+                    app:rgRound="true"
+                    app:rgStroke="@color/stroke" />
             </LinearLayout>
 
             <TextView
@@ -323,7 +324,7 @@
                     android:text="Reels"
                     android:textColor="@color/text"
                     android:textSize="14sp"
-                    app:rgCut="9dp"
+                    app:rgCut="0dp"
                     app:rgStroke="@color/stroke" />
 
                 <com.reelguard.app.AngledEditText
@@ -337,7 +338,7 @@
                     android:text="Shorts"
                     android:textColor="@color/text"
                     android:textSize="14sp"
-                    app:rgCut="9dp"
+                    app:rgCut="0dp"
                     app:rgStroke="@color/stroke" />
 
                 <TextView
@@ -388,7 +389,7 @@
                     android:textColor="@color/text"
                     android:textIsSelectable="true"
                     android:textSize="11sp"
-                    app:rgCut="8dp"
+                    app:rgCut="0dp"
                     app:rgStroke="@color/stroke" />
             </LinearLayout>
         </com.reelguard.app.AngledLinearLayout>

@@ -28,10 +28,10 @@ class BlockChartView @JvmOverloads constructor(
     private val barPaint = Paint(Paint.ANTI_ALIAS_FLAG)
     private val todayPaint = Paint(Paint.ANTI_ALIAS_FLAG)
     private val gridPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = 0x22FFFFFF; strokeWidth = 1f * d
+        color = 0x1AFFFFFF; strokeWidth = 1f * d
     }
     private val linePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-        color = 0xFFE9EEEC.toInt(); strokeWidth = 2.2f * d; style = Paint.Style.STROKE
+        color = 0xFF8C8C8C.toInt(); strokeWidth = 1.6f * d; style = Paint.Style.STROKE
         strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND
     }
     private val dotPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0xFFFFFFFF.toInt() }
@@ -61,8 +61,8 @@ class BlockChartView @JvmOverloads constructor(
     }
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
-        barPaint.shader = LinearGradient(0f, 0f, 0f, h.toFloat(), 0xFF1FD67F.toInt(), 0xFF0B5A36.toInt(), Shader.TileMode.CLAMP)
-        todayPaint.shader = LinearGradient(0f, 0f, 0f, h.toFloat(), 0xFFFFFFFF.toInt(), 0xFF1FD67F.toInt(), Shader.TileMode.CLAMP)
+        barPaint.shader = LinearGradient(0f, 0f, 0f, h.toFloat(), 0xFFFFFFFF.toInt(), 0xFF3A3A3A.toInt(), Shader.TileMode.CLAMP)
+        todayPaint.shader = LinearGradient(0f, 0f, 0f, h.toFloat(), 0xFF1FD67F.toInt(), 0xFF0E8A4F.toInt(), Shader.TileMode.CLAMP)
     }
 
     override fun onDraw(c: Canvas) {

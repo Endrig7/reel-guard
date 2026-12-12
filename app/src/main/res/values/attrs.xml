@@ -5,5 +5,6 @@
         <attr name="rgStroke" format="color" />
         <attr name="rgStrokeWidth" format="dimension" />
         <attr name="rgCut" format="dimension" />
+        <attr name="rgRound" format="boolean" />
     </declare-styleable>
 </resources>

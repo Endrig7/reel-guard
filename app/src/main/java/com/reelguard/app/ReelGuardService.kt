@@ -1,7 +1,12 @@
 package com.reelguard.app
 
 import android.accessibilityservice.AccessibilityService
+import android.content.BroadcastReceiver
+import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
+import android.view.KeyEvent
+import androidx.core.content.ContextCompat
 import android.net.Uri
 import android.os.Handler
 import android.os.Looper
@@ -51,14 +56,43 @@ class ReelGuardService : AccessibilityService() {
         fun selected(): String? = tabs.entries.firstOrNull { it.value }?.key
     }
 
+    private val screenOff = object : BroadcastReceiver() {
+        override fun onReceive(context: Context?, intent: Intent?) {
+            overlay?.hide()
+            viewerActive = false
+            viewerSig = null
+        }
+    }
+    private var screenOffRegistered = false
+
     override fun onServiceConnected() {
         super.onServiceConnected()
         overlay = QuoteOverlay(this)
+        if (!screenOffRegistered) {
+            ContextCompat.registerReceiver(this, screenOff, IntentFilter(Intent.ACTION_SCREEN_OFF), ContextCompat.RECEIVER_NOT_EXPORTED)
+            screenOffRegistered = true
+        }
         Watchdog.schedule(this)
         Watchdog.cancelNotice(this)
     }
 
+    /** While the popup is up, the system Back key/gesture closes it instead of acting on the app. */
+    override fun onKeyEvent(event: KeyEvent): Boolean {
+        try {
+            if (event.keyCode == KeyEvent.KEYCODE_BACK && overlay?.isShowing == true) {
+                if (event.action == KeyEvent.ACTION_UP) overlay?.hide()
+                return true
+            }
+        } catch (_: Throwable) {
+        }
+        return false
+    }
+
     override fun onUnbind(intent: Intent?): Boolean {
+        if (screenOffRegistered) {
+            try { unregisterReceiver(screenOff) } catch (_: Throwable) {}
+            screenOffRegistered = false
+        }
         overlay?.hide()
         Watchdog.notifyOff(this)
         return super.onUnbind(intent)

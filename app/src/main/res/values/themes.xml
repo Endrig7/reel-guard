@@ -35,59 +35,58 @@
     </style>
 
     <style name="RG.Label" parent="">
-        <item name="android:textColor">@color/accent1</item>
-        <item name="android:textSize">11sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:letterSpacing">0.2</item>
+        <item name="android:textColor">@color/text_dim</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.22</item>
     </style>
 
     <style name="RG.Title" parent="">
         <item name="android:textColor">@color/text</item>
-        <item name="android:textSize">15sp</item>
+        <item name="android:textSize">12sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:letterSpacing">0.12</item>
+        <item name="android:letterSpacing">0.22</item>
     </style>
 
     <style name="RG.Body" parent="">
         <item name="android:textColor">@color/text_dim</item>
-        <item name="android:textSize">13sp</item>
+        <item name="android:textSize">12sp</item>
         <item name="android:lineSpacingExtra">3dp</item>
     </style>
 
     <style name="RG.Card" parent="">
-        <item name="rgFill">@color/surface</item>
+        <item name="rgFill">#00000000</item>
         <item name="rgStroke">@color/stroke</item>
         <item name="rgStrokeWidth">1dp</item>
-        <item name="rgCut">18dp</item>
+        <item name="rgCut">0dp</item>
         <item name="android:padding">20dp</item>
-        <item name="android:layout_marginBottom">14dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
     </style>
 
     <style name="RG.Button.Primary" parent="">
-        <item name="rgFill">@color/accent1</item>
-        <item name="rgStroke">@color/accent1</item>
+        <item name="rgFill">#FFFFFF</item>
+        <item name="rgStroke">#FFFFFF</item>
         <item name="rgStrokeWidth">1dp</item>
-        <item name="rgCut">12dp</item>
-        <item name="android:textColor">@color/bg0</item>
+        <item name="rgCut">0dp</item>
+        <item name="android:textColor">#000000</item>
         <item name="android:textAllCaps">true</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textSize">13sp</item>
-        <item name="android:letterSpacing">0.14</item>
-        <item name="android:minHeight">50dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.18</item>
+        <item name="android:minHeight">52dp</item>
         <item name="android:stateListAnimator">@null</item>
     </style>
 
     <style name="RG.Button.Secondary" parent="">
         <item name="rgFill">#00000000</item>
-        <item name="rgStroke">@color/accent1</item>
+        <item name="rgStroke">#5A5A5A</item>
         <item name="rgStrokeWidth">1dp</item>
-        <item name="rgCut">12dp</item>
-        <item name="android:textColor">@color/accent1</item>
+        <item name="rgCut">0dp</item>
+        <item name="android:textColor">#FFFFFF</item>
         <item name="android:textAllCaps">true</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:textSize">13sp</item>
-        <item name="android:letterSpacing">0.14</item>
-        <item name="android:minHeight">46dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.18</item>
+        <item name="android:minHeight">48dp</item>
         <item name="android:stateListAnimator">@null</item>
     </style>
 </resources>

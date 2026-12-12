@@ -288,7 +288,7 @@ class MainActivity : AppCompatActivity() {
         val red = getColor(R.color.bad)
         binding.statusText.text = if (on) "\u25CF  PROTECTED" else "\u25CF  OFF \u2014 TAP TO FIX"
         binding.statusText.setTextColor(if (on) green else red)
-        binding.statusText.setColors(if (on) 0xFF0B2016.toInt() else 0xFF1A0A0D.toInt(), if (on) green else red, 10f * resources.displayMetrics.density)
+        binding.statusText.setColors(0x00000000, if (on) green else red, true)
         binding.statusText.setOnClickListener {
             if (!on) openAccessibilitySettings()
         }

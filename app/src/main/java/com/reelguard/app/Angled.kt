@@ -19,7 +19,8 @@ class AngledDrawable(
     private var fill: Int,
     private val stroke: Int,
     private val strokeWidth: Float,
-    private val cut: Float
+    private val cut: Float,
+    private val round: Boolean = false
 ) : Drawable() {
 
     private val fillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
@@ -39,6 +40,15 @@ class AngledDrawable(
         val btm = b.bottom - i
         val c = minOf(cut, (r - l) / 2f, (btm - t) / 2f)
         path.reset()
+        if (round) {
+            val rad = (btm - t) / 2f
+            path.addRoundRect(l, t, r, btm, rad, rad, Path.Direction.CW)
+            return
+        }
+        if (c <= 0f) {
+            path.addRect(l, t, r, btm, Path.Direction.CW)
+            return
+        }
         path.moveTo(l, t)
         path.lineTo(r - c, t)
         path.lineTo(r, t + c)
@@ -73,7 +83,8 @@ private fun applyAngled(view: View, context: Context, attrs: AttributeSet?): Ang
         a.getColor(R.styleable.Angled_rgFill, 0),
         a.getColor(R.styleable.Angled_rgStroke, 0),
         a.getDimension(R.styleable.Angled_rgStrokeWidth, 1f * d),
-        a.getDimension(R.styleable.Angled_rgCut, 14f * d)
+        a.getDimension(R.styleable.Angled_rgCut, 0f),
+        a.getBoolean(R.styleable.Angled_rgRound, false)
     )
     a.recycle()
     val pl = view.paddingLeft; val pt = view.paddingTop; val pr = view.paddingRight; val pb = view.paddingBottom
@@ -92,9 +103,9 @@ class AngledTextView @JvmOverloads constructor(
     context: Context, attrs: AttributeSet? = null, defStyle: Int = android.R.attr.textViewStyle
 ) : AppCompatTextView(context, attrs, defStyle) {
     private val bg = applyAngled(this, context, attrs)
-    fun setColors(fill: Int, stroke: Int, cut: Float = 8f * resources.displayMetrics.density) {
+    fun setColors(fill: Int, stroke: Int, round: Boolean = true) {
         val p = intArrayOf(paddingLeft, paddingTop, paddingRight, paddingBottom)
-        background = AngledDrawable(fill, stroke, 1f * resources.displayMetrics.density, cut)
+        background = AngledDrawable(fill, stroke, 1f * resources.displayMetrics.density, 0f, round)
         setPadding(p[0], p[1], p[2], p[3])
     }
 }

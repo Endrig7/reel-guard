@@ -15,6 +15,8 @@ class QuoteOverlay(private val service: AccessibilityService) {
     private var view: View? = null
     private val failsafe = Runnable { hide() }
 
+    val isShowing: Boolean get() = view != null
+
     fun show(todayCount: Int) {
         if (view != null) return
         val v = QuoteView.create(service, todayCount) { hide() }
@@ -29,7 +31,7 @@ class QuoteOverlay(private val service: AccessibilityService) {
             wm.addView(v, lp)
             view = v
             // Safety net so a forgotten popup can never trap the screen forever.
-            handler.postDelayed(failsafe, 120_000)
+            handler.postDelayed(failsafe, 45_000)
         } catch (_: Throwable) {
         }
     }
